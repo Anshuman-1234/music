@@ -1,0 +1,3855 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+  <title>Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body style="overflow: hidden;">
+  <div class="layout">
+  <nav id="sidebar">
+    <ul>
+      <li>
+        <div class="sidebar-top">
+          <div class="layer1">
+            <a href="#" class="music-logo">
+
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 167 180">
+                <path
+                  d="M0 0 C5.32870024 1.06574005 6.15757454 1.72583033 9.8125 5.375 C17.4280596 12.56804547 26.08691356 18.1072181 34.8125 23.8515625 C42.20390372 28.72089941 47.6130069 32.55509719 51 41 C51.45052734 42.00740234 51.45052734 42.00740234 51.91015625 43.03515625 C55.92900254 53.63369508 55.83868634 67.65029909 51.75 78.1875 C50.484375 80.98046875 50.484375 80.98046875 49 83 C46.828125 83.80078125 46.828125 83.80078125 45 84 C45.03480469 83.18917969 45.06960937 82.37835938 45.10546875 81.54296875 C45.35164823 71.47305585 44.59654674 62.06244601 38 54 C37.55269531 53.43796875 37.10539062 52.8759375 36.64453125 52.296875 C30.94534876 45.82372946 23.05317385 42.68439128 15 40 C14.99413376 40.84223114 14.98826752 41.68446228 14.98222351 42.55221558 C14.92409715 50.52543322 14.85190765 58.49837666 14.76428509 66.47132683 C14.71973353 70.56940585 14.68044486 74.66738895 14.65356445 78.765625 C14.62737839 82.72750787 14.5868706 86.68901849 14.53681374 90.6506691 C14.52024769 92.15512555 14.50866998 93.65964623 14.50238609 95.16418076 C14.45258649 106.00068427 14.12337448 116.24842564 7 125 C-0.37085906 131.89015086 -7.16173806 134.39605914 -17.0546875 134.27734375 C-24.80200449 133.54782186 -31.96521535 129.95718795 -37 124 C-41.91834359 116.73107142 -43.9463465 109.08365605 -42.58984375 100.36328125 C-40.48382234 92.12835919 -35.92455909 85.59456764 -28.76953125 80.96484375 C-22.66406591 77.63581519 -15.8058679 77.1864451 -9 78 C-6.03 78.99 -3.06 79.98 0 81 C0 54.27 0 27.54 0 0 Z "
+                  fill="#FFFFFF" transform="translate(87,3)" />
+                <path
+                  d="M0 0 C0.125 3.375 0.125 3.375 0 7 C-2.53229324 9.53229324 -3.86022501 9.39275653 -7.375 9.8125 C-18.13331372 11.48744705 -26.98037275 15.6460947 -35 23 C-35.62648438 23.56074219 -36.25296875 24.12148437 -36.8984375 24.69921875 C-44.91395263 32.76723725 -49.01921145 45.43175541 -49.25 56.625 C-49.06325473 70.44415027 -43.46860125 82.42455463 -34.09765625 92.375 C-22.78387197 102.72163208 -8.94117174 104.75397095 5.72265625 104.17919922 C10.61715752 103.79406158 14.68512881 102.25154022 19 100 C19.87011719 99.55269531 20.74023438 99.10539062 21.63671875 98.64453125 C32.56829435 92.5496468 40.3152578 83.66172302 44.0703125 71.546875 C45.28061838 66.40013738 46.14373222 61.21544919 47 56 C53.15234375 55.90234375 53.15234375 55.90234375 55 56 C56 57 56 57 56.1640625 60.07421875 C55.48424775 76.34121455 48.40139025 88.69362134 37 100 C23.11106052 112.44691844 7.9188644 114.89799448 -10 114 C-24.42112011 112.94285012 -36.71464401 104.23989203 -46.02734375 93.70703125 C-55.38596373 82.21155935 -59.8557738 67.9183966 -59.32421875 53.08984375 C-58.7765567 47.87055847 -57.58020837 42.99594261 -56 38 C-55.75636719 37.16984375 -55.51273438 36.3396875 -55.26171875 35.484375 C-50.630498 21.87604863 -40.14492824 11.7148592 -27.61328125 5.25390625 C-18.94164713 1.27582987 -9.57225059 -2.37142555 0 0 Z "
+                  fill="#FFFFFF" transform="translate(74,52)" />
+                <path
+                  d="M0 0 C1.9375 0.8125 1.9375 0.8125 3.9375 3.8125 C3.6597514 7.5208191 1.76476054 9.34130912 -0.75 11.9375 C-13.0429169 25.43775695 -17.85462569 41.78628836 -17.0625 59.8125 C-15.82517727 72.99708649 -9.99331871 85.21362792 -1.0625 94.8125 C-0.53140625 95.43382812 -0.0003125 96.05515625 0.546875 96.6953125 C10.79848229 108.01268094 24.50480892 113.05420988 39.359375 114.22265625 C54.6329552 114.96314327 68.71683196 111.16608951 80.9375 101.8125 C81.64003906 101.30203125 82.34257813 100.7915625 83.06640625 100.265625 C90.24831132 94.58756306 96.10894196 86.09427556 99.9375 77.8125 C105.6875 77.6875 105.6875 77.6875 107.9375 78.8125 C107.54894001 85.02945989 105.53675137 88.79592684 101.9375 93.8125 C101.41929687 94.54726562 100.90109375 95.28203125 100.3671875 96.0390625 C89.22055327 111.12590232 74.10067873 119.86964843 55.9375 123.8125 C34.28371962 125.56180836 15.96848833 122.14592774 -1.5625 108.8125 C-13.75191063 98.36443375 -22.8446218 84.74713402 -26.0625 68.8125 C-27.16671575 52.69999047 -28.01940963 36.3178548 -20.0625 21.8125 C-19.59457031 20.88308594 -19.12664063 19.95367187 -18.64453125 18.99609375 C-15.52102487 13.26529073 -7.34169892 -0.66742717 0 0 Z "
+                  fill="#FFFFFF" transform="translate(29.0625,55.1875)" />
+              </svg>
+
+            </a>
+          </div>
+          <form id="Search">
+            <div class="layer2">
+              <div class="form-control">
+                <svg viewBox="0 0 16 16" class="search-svg" aria-hidden="true">
+                  <path
+                    d="M11.87 10.835c.018.015.035.03.051.047l3.864 3.863a.735.735 0 1 1-1.04 1.04l-3.863-3.864a.744.744 0 0 1-.047-.051 6.667 6.667 0 1 1 1.035-1.035zM6.667 12a5.333 5.333 0 1 0 0-10.667 5.333 5.333 0 0 0 0 10.667z">
+                  </path>
+                </svg>
+                <input type="text" id="searchInput" name="search" required>
+                <label>Search</label>
+              </div>
+            </div>
+          </form>
+          <button onclick=toggleSidebar() id="toggle-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed">
+              <path
+                d="m313-480 155 156q11 11 11.5 27.5T468-268q-11 11-28 11t-28-11L228-452q-6-6-8.5-13t-2.5-15q0-8 2.5-15t8.5-13l184-184q11-11 27.5-11.5T468-692q11 11 11 28t-11 28L313-480Zm264 0 155 156q11 11 11.5 27.5T732-268q-11 11-28 11t-28-11L492-452q-6-6-8.5-13t-2.5-15q0-8 2.5-15t8.5-13l184-184q11-11 27.5-11.5T732-692q11 11 11 28t-11 28L577-480Z" />
+            </svg>
+          </button>
+      </li>
+      <li>
+        <a href="/index">
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed">
+            <path
+              d="M240-200h120v-200q0-17 11.5-28.5T400-440h160q17 0 28.5 11.5T600-400v200h120v-360L480-740 240-560v360Zm-80 0v-360q0-19 8.5-36t23.5-28l240-180q21-16 48-16t48 16l240 180q15 11 23.5 28t8.5 36v360q0 33-23.5 56.5T720-120H560q-17 0-28.5-11.5T520-160v-200h-80v200q0 17-11.5 28.5T400-120H240q-33 0-56.5-23.5T160-200Zm320-270Z" />
+          </svg>
+          <span>Home</span>
+        </a>
+      </li>
+      <li class="active">
+        <a href="/dashboard">
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed">
+            <path
+              d="M520-640v-160q0-17 11.5-28.5T560-840h240q17 0 28.5 11.5T840-800v160q0 17-11.5 28.5T800-600H560q-17 0-28.5-11.5T520-640ZM120-480v-320q0-17 11.5-28.5T160-840h240q17 0 28.5 11.5T440-800v320q0 17-11.5 28.5T400-440H160q-17 0-28.5-11.5T120-480Zm400 320v-320q0-17 11.5-28.5T560-520h240q17 0 28.5 11.5T840-480v320q0 17-11.5 28.5T800-120H560q-17 0-28.5-11.5T520-160Zm-400 0v-160q0-17 11.5-28.5T160-360h240q17 0 28.5 11.5T440-320v160q0 17-11.5 28.5T400-120H160q-17 0-28.5-11.5T120-160Zm80-360h160v-240H200v240Zm400 320h160v-240H600v240Zm0-480h160v-80H600v80ZM200-200h160v-80H200v80Zm160-320Zm240-160Zm0 240ZM360-280Z" />
+          </svg>
+          <span>Explore</span>
+        </a>
+      </li>
+      <li>
+        <button onclick=toggleSubMenu(this) class="dropdown-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed">
+            <path
+              d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h207q16 0 30.5 6t25.5 17l57 57h320q33 0 56.5 23.5T880-640v400q0 33-23.5 56.5T800-160H160Zm0-80h640v-400H447l-80-80H160v480Zm0 0v-480 480Zm400-160v40q0 17 11.5 28.5T600-320q17 0 28.5-11.5T640-360v-40h40q17 0 28.5-11.5T720-440q0-17-11.5-28.5T680-480h-40v-40q0-17-11.5-28.5T600-560q-17 0-28.5 11.5T560-520v40h-40q-17 0-28.5 11.5T480-440q0 17 11.5 28.5T520-400h40Z" />
+          </svg>
+          <span>Library</span>
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed">
+            <path
+              d="M480-361q-8 0-15-2.5t-13-8.5L268-556q-11-11-11-28t11-28q11-11 28-11t28 11l156 156 156-156q11-11 28-11t28 11q11 11 11 28t-11 28L508-372q-6 6-13 8.5t-15 2.5Z" />
+          </svg>
+        </button>
+        <ul class="sub-menu">
+          <div>
+            <li>
+              <a href="/Recently">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#e3e3e3">
+                  <path
+                    d="m612-292 56-56-148-148v-184h-80v216l172 172ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-400Zm0 320q133 0 226.5-93.5T800-480q0-133-93.5-226.5T480-800q-133 0-226.5 93.5T160-480q0 133 93.5 226.5T480-160Z" />
+                </svg>
+                Recently Added
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#e3e3e3">
+                  <path
+                    d="M480-400q-50 0-85-35t-35-85v-240q0-50 35-85t85-35q50 0 85 35t35 85v240q0 50-35 85t-85 35Zm0-240Zm-40 520v-123q-104-14-172-93t-68-184h80q0 83 58.5 141.5T480-320q83 0 141.5-58.5T680-520h80q0 105-68 184t-172 93v123h-80Zm40-360q17 0 28.5-11.5T520-520v-240q0-17-11.5-28.5T480-800q-17 0-28.5 11.5T440-760v240q0 17 11.5 28.5T480-480Z" />
+                </svg>
+                Artists
+              </a>
+
+            </li>
+            <li>
+              <a href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#e3e3e3">
+                  <path
+                    d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h240l80 80h320q33 0 56.5 23.5T880-640H447l-80-80H160v480l96-320h684L837-217q-8 26-29.5 41.5T760-160H160Zm84-80h516l72-240H316l-72 240Zm0 0 72-240-72 240Zm-84-400v-80 80Z" />
+                </svg>
+                Albums
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="#e3e3e3">
+                  <path d="M0 0h24v24H0V0z" fill="none" />
+                  <path
+                    d="M12 3l.01 10.55c-.59-.34-1.27-.55-2-.55C7.79 13 6 14.79 6 17s1.79 4 4.01 4S14 19.21 14 17V7h4V3h-6zm-1.99 16c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z" />
+                </svg>
+                Songs
+              </a>
+            </li>
+          </div>
+        </ul>
+      </li>
+      <li>
+        <button onclick=toggleSubMenu(this) class="dropdown-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed">
+            <path
+              d="m221-313 142-142q12-12 28-11.5t28 12.5q11 12 11 28t-11 28L250-228q-12 12-28 12t-28-12l-86-86q-11-11-11-28t11-28q11-11 28-11t28 11l57 57Zm0-320 142-142q12-12 28-11.5t28 12.5q11 12 11 28t-11 28L250-548q-12 12-28 12t-28-12l-86-86q-11-11-11-28t11-28q11-11 28-11t28 11l57 57Zm339 353q-17 0-28.5-11.5T520-320q0-17 11.5-28.5T560-360h280q17 0 28.5 11.5T880-320q0 17-11.5 28.5T840-280H560Zm0-320q-17 0-28.5-11.5T520-640q0-17 11.5-28.5T560-680h280q17 0 28.5 11.5T880-640q0 17-11.5 28.5T840-600H560Z" />
+          </svg>
+          <span>PodCasts</span>
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed">
+            <path
+              d="M480-361q-8 0-15-2.5t-13-8.5L268-556q-11-11-11-28t11-28q11-11 28-11t28 11l156 156 156-156q11-11 28-11t28 11q11 11 11 28t-11 28L508-372q-6 6-13 8.5t-15 2.5Z" />
+          </svg>
+        </button>
+        <ul class="sub-menu">
+          <div>
+            <li><a href="#">Work</a></li>
+            <li><a href="#">Private</a></li>
+            <li><a href="#">Coding</a></li>
+            <li><a href="#">Gardening</a></li>
+            <li><a href="#">School</a></li>
+          </div>
+        </ul>
+      </li>
+      <li>
+        <a href="/">
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed">
+            <path
+              d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-40q0-17 11.5-28.5T280-880q17 0 28.5 11.5T320-840v40h320v-40q0-17 11.5-28.5T680-880q17 0 28.5 11.5T720-840v40h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Zm280 240q-17 0-28.5-11.5T440-440q0-17 11.5-28.5T480-480q17 0 28.5 11.5T520-440q0 17-11.5 28.5T480-400Zm-160 0q-17 0-28.5-11.5T280-440q0-17 11.5-28.5T320-480q17 0 28.5 11.5T360-440q0 17-11.5 28.5T320-400Zm320 0q-17 0-28.5-11.5T600-440q0-17 11.5-28.5T640-480q17 0 28.5 11.5T680-440q0 17-11.5 28.5T640-400ZM480-240q-17 0-28.5-11.5T440-280q0-17 11.5-28.5T480-320q17 0 28.5 11.5T520-280q0 17-11.5 28.5T480-240Zm-160 0q-17 0-28.5-11.5T280-280q0-17 11.5-28.5T320-320q17 0 28.5 11.5T360-280q0 17-11.5 28.5T320-240Zm320 0q-17 0-28.5-11.5T600-280q0-17 11.5-28.5T640-320q17 0 28.5 11.5T680-280q0 17-11.5 28.5T640-240Z" />
+          </svg>
+          <span>Calendar</span>
+        </a>
+      </li>
+      <li>
+        <a href="/">
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed">
+            <path
+              d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-240v-32q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v32q0 33-23.5 56.5T720-160H240q-33 0-56.5-23.5T160-240Zm80 0h480v-32q0-11-5.5-20T700-306q-54-27-109-40.5T480-360q-56 0-111 13.5T260-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560Zm0-80Zm0 400Z" />
+          </svg>
+          <span>Profile</span>
+        </a>
+      </li>
+      <li class="panelbtn">
+
+        <button id="openBtn" class="panel-open-btn">▶ Open Panel</button>
+
+      </li>
+    </ul>
+  </nav>
+  <div id="sidePanel" class="side-panel">
+    <div class="panel-header">
+      <h3>Panel</h3>
+      <button id="closeBtn">✕</button>
+    </div>
+
+    <div class="panel-content">
+      <video src="your-video.mp4" controls></video>
+    </div>
+
+    <div id="resizeHandle" class="panel-resize-handle"></div>
+  </div>
+
+  <div class="side-rail" id="sideRail">
+    <button class="rail-btn" title="Open Panel">❯</button>
+  </div>
+
+
+  <!-- <div class="player">player</div> -->
+  <main>
+
+    <div class="section-header ">
+      <h2>New albums & singles</h2>
+      <div class="section-actions section-actions--top">
+        <button class="arrow-btn left" aria-label="Scroll left">‹</button>
+        <button class="arrow-btn right" aria-label="Scroll right">›</button>
+        <a href="/More1" class="more-link">More</a>
+      </div>
+    </div>
+    <div class="carousel" id="recent-carousel">
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album12.jpg"
+        data-title="Pardesiya (From Param Sundari)" data-artist="Sachin-Jigar"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist4.jpeg"
+        data-type="Song" data-year="2025">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album12.jpg"
+          alt="">
+        <p style="cursor: pointer;">Pardesiya(From "Param Sundari")</p>
+        <div class="Artists">
+          <a href="#">Sonu Nigam</a>,
+          <a href="#">Sachin-Jigar</a>,
+          <a href="#">Amitabh Bhattacharaya</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album7.jpg"
+        data-title="Sitaare" data-artist="Arijit Singh, Amitabh Bhattacharya"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist3.jpeg"
+        data-type="Single" data-year="2024">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album7.jpg">
+        <p>Sitaare</p>
+        <div class="Artists">
+          <a>Arijit Singh</a>, <a>Amitabh Bhattacharya</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album9.jpg"
+        data-title="Khat" data-artist="Navjot Ahuja"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist22.jpg"
+        data-type="Single" data-year="2024">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album9.jpg">
+        <p>Khat</p>
+        <div class="Artists">
+          <a>Navjot Ahuja</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album10.jpg"
+        data-title="Gehra Hua" data-artist="Arijit Singh, Shashwat Sachdev, Irshad Kamil, Armaan Khan"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist3.jpeg"
+        data-type="Single" data-year="2024">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album10.jpg">
+        <p>Gehra Hua</p>
+        <div class="Artists">
+          <a>Arijit Singh</a>, <a>Shashwat Sachdev</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album11.png"
+        data-title="Dhun (From Saiyaara)" data-artist="Arijit Singh, Mithoon"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist3.jpeg"
+        data-type="Single" data-year="2024">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album11.png">
+        <p>Dhun (From Saiyaara)</p>
+        <div class="Artists">
+          <a>Arijit Singh</a>, <a>Mithoon</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album13.jpg"
+        data-title="Barbaad (From Saiyaara)" data-artist="Jubin Nautiyal, The Rish"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist21.jpg"
+        data-type="Single" data-year="2024">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album13.jpg">
+        <p>Barbaad (From Saiyaara)</p>
+        <div class="Artists">
+          <a>Jubin Nautiyal</a>, <a>The Rish</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album2.jpg"
+        data-title="Ekdantaya Vakratundaya" data-artist="Soumya Pandey" data-type="Devotional" data-year="2023">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album2.jpg">
+        <p>Ekdantaya Vakratundaya</p>
+        <div class="Artists">
+          <a>Soumya Pandey</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album3.jpg"
+        data-title="Gajanana" data-artist="Sukhwinder Singh, Prashant Ingole, Shreyas Puranik" data-type="Devotional"
+        data-year="2023">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album3.jpg">
+        <p>Gajanana</p>
+        <div class="Artists">
+          <a>Sukhwinder Singh</a>, <a>Prashant Ingole</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album1.jpg"
+        data-title="Deva Shree Ganesha" data-artist="Ajay-Atul, Ajay Gogavale" data-type="Devotional" data-year="2012">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album1.jpg">
+        <p>Deva Shree Ganesha</p>
+        <div class="Artists">
+          <a>Ajay-Atul</a>, <a>Ajay Gogavale</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album4.jpg"
+        data-title="Shree Ganeshay Dheemahi" data-artist="Shankar Mahadevan, Chorus" data-type="Devotional"
+        data-year="2010">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album4.jpg">
+        <p>Shree Ganeshay Dheemahi</p>
+        <div class="Artists">
+          <a>Shankar Mahadevan</a>, <a>Chorus</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album6.jpg"
+        data-title="Gann Deva (From Street Dancer 3D)" data-artist="Divya Kumar, Sachin-Jigar" data-type="Single"
+        data-year="2020">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album6.jpg">
+        <p>Gann Deva (From Street Dancer 3D)</p>
+        <div class="Artists">
+          <a>Divya Kumar</a>, <a>Sachin-Jigar</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album5.jpg"
+        data-title="For A Reason" data-artist="Karan Aujla, Ikky" data-type="Single" data-year="2023">
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album5.jpg">
+        <p>For A Reason</p>
+        <div class="Artists">
+          <a>Karan Aujla</a>, <a>Ikky</a>
+        </div>
+      </div>
+
+
+
+    </div>
+
+    <div class="section-header-l2 ">
+      <h2>Discover Picks For You</h2>
+      <div class="section-actions section-actions--bottom">
+        <button class="arrow-btn left" aria-label="Scroll left">‹</button>
+        <button class="arrow-btn right" aria-label="Scroll right">›</button>
+        <!-- <a href="More2.html" class="more-link2">More</a> -->
+      </div>
+    </div>
+    <div class="carousel-l2" id="discover-carousel">
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album18.jpg"
+        data-title="Aashiqui 2" data-artist="Mithoon, Ankit Tiwari, Jeet Gannguli"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist23.jpg"
+        data-type="Album" data-year="2013">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album18.jpg"
+          alt="">
+        <p style="cursor: pointer;">Aashiqui 2</p>
+        <div class="Artists">
+          <a href="#">Mithoon</a>,
+          <a href="#">Ankit Tiwari</a>,
+          <a href="#">Jeet Gannguli</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album19.jpg"
+        data-title="Citylights(Original Motion Picture Soundtrack)" data-artist="Jeet Gannguli, Rashmi Virag"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist24.jpg"
+        data-type="Album" data-year="2014">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album19.jpg"
+          alt="">
+        <p style="cursor: pointer;">Citylights(Original Motion Picture Soundtrack)</p>
+        <div class="Artists">
+          <a href="#">Jeet Gannguli</a>,
+          <a href="#">Rashmi Virag</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album20.jpg"
+        data-title="Saiyaara" data-artist="Tanishk Bagchi, Faheem Abdullah, The Rish, Mithoon"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist25.jpg"
+        data-type="Album" data-year="2014">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album20.jpg"
+          alt="">
+        <p style="cursor: pointer;">Saiyaara</p>
+        <div class="Artists wrap">
+          <a href="#">Tanishk Bagchi</a>,
+          <a href="#">Faheem Abdullah</a>,
+          <a href="#">The Rish</a>,
+          <a href="#">Mithoon</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album21.jpg"
+        data-title="Humnava Mere" data-artist="Jubin Nautiyal, Manoj Muntashir"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist21.jpg"
+        data-type="Album" data-year="2018">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album21.jpg"
+          alt="">
+        <p style="cursor: pointer;">Humnava Mere</p>
+        <div class="Artists wrap">
+          <a href="#">Jubin Nautiyal</a>,
+          <a href="#">Manoj Muntashir</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album22.jpg"
+        data-title="Kabir Singh" data-artist="Arijit Singh, Sachet-Parampara"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist3.jpeg"
+        data-type="Album" data-year="2019">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album22.jpg"
+          alt="">
+        <p style="cursor: pointer;">Kabir Singh</p>
+        <div class="Artists">
+          <a href="#">Arijit Singh</a>,
+          <a href="#">Sachet-Parampara</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album23.jpg"
+        data-title="Marjaavaan" data-artist="Arijit Singh, Tanishk Bagchi, Rashmi Virag"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist3.jpeg"
+        data-type="Album" data-year="2019">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album23.jpg"
+          alt="">
+        <p style="cursor: pointer;">Marjaavaan</p>
+        <div class="Artists">
+          <a href="#">Arijit Singh</a>,
+          <a href="#">Tanishk Bagchi</a>,
+          <a href="#">Rashmi Virag</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album24.jpg"
+        data-title="Hamari Adhuri Kahani(Original Picture Soundtrack)" data-artist="Jeet Gannguli, Mithoon, Ami Mishra"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist24.jpg"
+        data-type="Album" data-year="2015">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album24.jpg"
+          alt="">
+        <p style="cursor: pointer;">Hamari Adhuri Kahani(Original Picture Soundtrack)</p>
+        <div class="Artists">
+          <a href="#">Jeet Gannguli</a>,
+          <a href="#">Mithoon</a>,
+          <a href="#">Ami Mishra</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album25.jpg"
+        data-title="Humsafar (From &quot;Saiyaara&quot;)"
+        data-artist="Sachet-Parampara, Sachet Tandon, Parampara Tandon, Irshad Kamil"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist18.jpeg"
+        data-type="Single" data-year="2025">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album25.jpg"
+          alt="">
+        <p style="cursor: pointer;">Humsafar(From "Saiyaara")</p>
+        <div class="Artists">
+          <a href="#">Sachet-Parampara</a>,
+          <a href="#">Sachet Tandon</a>,
+          <a href="#">Parampara Tandon</a>,
+          <a href="#">Irshad Kamil</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album26.jpg"
+        data-title="Ek Villain" data-artist="Mithoon, Ankit Tiwari"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist23.jpg"
+        data-type="Album" data-year="2014">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album26.jpg"
+          alt="">
+        <p style="cursor: pointer;">Ek Villain</p>
+        <div class="Artists">
+          <a href="#">Mithoon</a>,
+          <a href="#">Ankit Tiwari</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album27.jpg"
+        data-title="Prince(Original Picture Soundtrack)" data-artist="Sachin Gupta"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist26.jpg"
+        data-type="Album" data-year="2010">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album27.jpg"
+          alt="">
+        <p style="cursor: pointer;">Prince(Original Picture Soundtrack)</p>
+        <div class="Artists">
+          <a href="#">Sachin Gupta</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section-header-l2 ">
+      <h2>Discover Picks For You</h2>
+      <div class="section-actions section-actions--bottom">
+        <button class="arrow-btn left" aria-label="Scroll left">‹</button>
+        <button class="arrow-btn right" aria-label="Scroll right">›</button>
+        <!-- <a href="More2.html" class="more-link2">More</a> -->
+      </div>
+    </div>
+    <div class="carousel-l2" id="discover-carousel">
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album18.jpg"
+        data-title="Aashiqui 2" data-artist="Mithoon, Ankit Tiwari, Jeet Gannguli"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist23.jpg"
+        data-type="Album" data-year="2013">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album18.jpg"
+          alt="">
+        <p style="cursor: pointer;">Aashiqui 2</p>
+        <div class="Artists">
+          <a href="#">Mithoon</a>,
+          <a href="#">Ankit Tiwari</a>,
+          <a href="#">Jeet Gannguli</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album19.jpg"
+        data-title="Citylights(Original Motion Picture Soundtrack)" data-artist="Jeet Gannguli, Rashmi Virag"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist24.jpg"
+        data-type="Album" data-year="2014">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album19.jpg"
+          alt="">
+        <p style="cursor: pointer;">Citylights(Original Motion Picture Soundtrack)</p>
+        <div class="Artists">
+          <a href="#">Jeet Gannguli</a>,
+          <a href="#">Rashmi Virag</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album20.jpg"
+        data-title="Saiyaara" data-artist="Tanishk Bagchi, Faheem Abdullah, The Rish, Mithoon"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist25.jpg"
+        data-type="Album" data-year="2014">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album20.jpg"
+          alt="">
+        <p style="cursor: pointer;">Saiyaara</p>
+        <div class="Artists wrap">
+          <a href="#">Tanishk Bagchi</a>,
+          <a href="#">Faheem Abdullah</a>,
+          <a href="#">The Rish</a>,
+          <a href="#">Mithoon</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album21.jpg"
+        data-title="Humnava Mere" data-artist="Jubin Nautiyal, Manoj Muntashir"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist21.jpg"
+        data-type="Album" data-year="2018">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album21.jpg"
+          alt="">
+        <p style="cursor: pointer;">Humnava Mere</p>
+        <div class="Artists wrap">
+          <a href="#">Jubin Nautiyal</a>,
+          <a href="#">Manoj Muntashir</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album22.jpg"
+        data-title="Kabir Singh" data-artist="Arijit Singh, Sachet-Parampara"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist3.jpeg"
+        data-type="Album" data-year="2019">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album22.jpg"
+          alt="">
+        <p style="cursor: pointer;">Kabir Singh</p>
+        <div class="Artists">
+          <a href="#">Arijit Singh</a>,
+          <a href="#">Sachet-Parampara</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album23.jpg"
+        data-title="Marjaavaan" data-artist="Arijit Singh, Tanishk Bagchi, Rashmi Virag"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist3.jpeg"
+        data-type="Album" data-year="2019">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album23.jpg"
+          alt="">
+        <p style="cursor: pointer;">Marjaavaan</p>
+        <div class="Artists">
+          <a href="#">Arijit Singh</a>,
+          <a href="#">Tanishk Bagchi</a>,
+          <a href="#">Rashmi Virag</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album24.jpg"
+        data-title="Hamari Adhuri Kahani(Original Picture Soundtrack)" data-artist="Jeet Gannguli, Mithoon, Ami Mishra"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist24.jpg"
+        data-type="Album" data-year="2015">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album24.jpg"
+          alt="">
+        <p style="cursor: pointer;">Hamari Adhuri Kahani(Original Picture Soundtrack)</p>
+        <div class="Artists">
+          <a href="#">Jeet Gannguli</a>,
+          <a href="#">Mithoon</a>,
+          <a href="#">Ami Mishra</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album25.jpg"
+        data-title="Humsafar (From &quot;Saiyaara&quot;)"
+        data-artist="Sachet-Parampara, Sachet Tandon, Parampara Tandon, Irshad Kamil"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist18.jpeg"
+        data-type="Single" data-year="2025">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album25.jpg"
+          alt="">
+        <p style="cursor: pointer;">Humsafar(From "Saiyaara")</p>
+        <div class="Artists">
+          <a href="#">Sachet-Parampara</a>,
+          <a href="#">Sachet Tandon</a>,
+          <a href="#">Parampara Tandon</a>,
+          <a href="#">Irshad Kamil</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album26.jpg"
+        data-title="Ek Villain" data-artist="Mithoon, Ankit Tiwari"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist23.jpg"
+        data-type="Album" data-year="2014">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album26.jpg"
+          alt="">
+        <p style="cursor: pointer;">Ek Villain</p>
+        <div class="Artists">
+          <a href="#">Mithoon</a>,
+          <a href="#">Ankit Tiwari</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album27.jpg"
+        data-title="Prince(Original Picture Soundtrack)" data-artist="Sachin Gupta"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist26.jpg"
+        data-type="Album" data-year="2010">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album27.jpg"
+          alt="">
+        <p style="cursor: pointer;">Prince(Original Picture Soundtrack)</p>
+        <div class="Artists">
+          <a href="#">Sachin Gupta</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section-header-l2 ">
+      <h2>Discover Picks For You</h2>
+      <div class="section-actions section-actions--bottom">
+        <button class="arrow-btn left" aria-label="Scroll left">‹</button>
+        <button class="arrow-btn right" aria-label="Scroll right">›</button>
+        <!-- <a href="More2.html" class="more-link2">More</a> -->
+      </div>
+    </div>
+    <div class="carousel-l2" id="discover-carousel">
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album18.jpg"
+        data-title="Aashiqui 2" data-artist="Mithoon, Ankit Tiwari, Jeet Gannguli"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist23.jpg"
+        data-type="Album" data-year="2013">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album18.jpg"
+          alt="">
+        <p style="cursor: pointer;">Aashiqui 2</p>
+        <div class="Artists">
+          <a href="#">Mithoon</a>,
+          <a href="#">Ankit Tiwari</a>,
+          <a href="#">Jeet Gannguli</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album19.jpg"
+        data-title="Citylights(Original Motion Picture Soundtrack)" data-artist="Jeet Gannguli, Rashmi Virag"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist24.jpg"
+        data-type="Album" data-year="2014">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album19.jpg"
+          alt="">
+        <p style="cursor: pointer;">Citylights(Original Motion Picture Soundtrack)</p>
+        <div class="Artists">
+          <a href="#">Jeet Gannguli</a>,
+          <a href="#">Rashmi Virag</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album20.jpg"
+        data-title="Saiyaara" data-artist="Tanishk Bagchi, Faheem Abdullah, The Rish, Mithoon"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist25.jpg"
+        data-type="Album" data-year="2014">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album20.jpg"
+          alt="">
+        <p style="cursor: pointer;">Saiyaara</p>
+        <div class="Artists wrap">
+          <a href="#">Tanishk Bagchi</a>,
+          <a href="#">Faheem Abdullah</a>,
+          <a href="#">The Rish</a>,
+          <a href="#">Mithoon</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album21.jpg"
+        data-title="Humnava Mere" data-artist="Jubin Nautiyal, Manoj Muntashir"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist21.jpg"
+        data-type="Album" data-year="2018">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album21.jpg"
+          alt="">
+        <p style="cursor: pointer;">Humnava Mere</p>
+        <div class="Artists wrap">
+          <a href="#">Jubin Nautiyal</a>,
+          <a href="#">Manoj Muntashir</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album22.jpg"
+        data-title="Kabir Singh" data-artist="Arijit Singh, Sachet-Parampara"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist3.jpeg"
+        data-type="Album" data-year="2019">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album22.jpg"
+          alt="">
+        <p style="cursor: pointer;">Kabir Singh</p>
+        <div class="Artists">
+          <a href="#">Arijit Singh</a>,
+          <a href="#">Sachet-Parampara</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album23.jpg"
+        data-title="Marjaavaan" data-artist="Arijit Singh, Tanishk Bagchi, Rashmi Virag"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist3.jpeg"
+        data-type="Album" data-year="2019">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album23.jpg"
+          alt="">
+        <p style="cursor: pointer;">Marjaavaan</p>
+        <div class="Artists">
+          <a href="#">Arijit Singh</a>,
+          <a href="#">Tanishk Bagchi</a>,
+          <a href="#">Rashmi Virag</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album24.jpg"
+        data-title="Hamari Adhuri Kahani(Original Picture Soundtrack)" data-artist="Jeet Gannguli, Mithoon, Ami Mishra"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist24.jpg"
+        data-type="Album" data-year="2015">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album24.jpg"
+          alt="">
+        <p style="cursor: pointer;">Hamari Adhuri Kahani(Original Picture Soundtrack)</p>
+        <div class="Artists">
+          <a href="#">Jeet Gannguli</a>,
+          <a href="#">Mithoon</a>,
+          <a href="#">Ami Mishra</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album25.jpg"
+        data-title="Humsafar (From &quot;Saiyaara&quot;)"
+        data-artist="Sachet-Parampara, Sachet Tandon, Parampara Tandon, Irshad Kamil"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist18.jpeg"
+        data-type="Single" data-year="2025">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album25.jpg"
+          alt="">
+        <p style="cursor: pointer;">Humsafar(From "Saiyaara")</p>
+        <div class="Artists">
+          <a href="#">Sachet-Parampara</a>,
+          <a href="#">Sachet Tandon</a>,
+          <a href="#">Parampara Tandon</a>,
+          <a href="#">Irshad Kamil</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album26.jpg"
+        data-title="Ek Villain" data-artist="Mithoon, Ankit Tiwari"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist23.jpg"
+        data-type="Album" data-year="2014">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album26.jpg"
+          alt="">
+        <p style="cursor: pointer;">Ek Villain</p>
+        <div class="Artists">
+          <a href="#">Mithoon</a>,
+          <a href="#">Ankit Tiwari</a>
+        </div>
+      </div>
+
+      <div class="card album-card"
+        data-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album27.jpg"
+        data-title="Prince(Original Picture Soundtrack)" data-artist="Sachin Gupta"
+        data-artist-img="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Artist26.jpg"
+        data-type="Album" data-year="2010">
+
+        <button class="add-btn">+</button>
+        <img class="cards" src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/Albums/Album27.jpg"
+          alt="">
+        <p style="cursor: pointer;">Prince(Original Picture Soundtrack)</p>
+        <div class="Artists">
+          <a href="#">Sachin Gupta</a>
+        </div>
+      </div>
+  </main>
+  </div>
+</body>
+
+</html>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --base-clr: #11121a;
+  --line-clr: #42434a;
+  --hover-clr: #222533;
+  --text-clr: #e6e6ef;
+  --accent-clr: #5e63ff;
+  --secondary-text-clr: #b0b3c1;
+  --player-height: 82px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: Poppins, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-color: var(--base-clr);
+  color: var(--text-clr);
+  display: grid;
+  grid-template-columns: auto 1fr;
+
+}
+
+.player {
+  background-color: var(--hover-clr);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 85px;
+  z-index: 100;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .player {
+    background-color: blue;
+    position: fixed;
+    bottom: 57px;
+    width: 100%;
+    height: 82px;
+    z-index: 100;
+    overflow: hidden;
+  }
+
+
+}
+
+.layer1 {
+  padding: 17px 30px;
+  display: flex;
+  justify-content: flex-start;
+  overflow: visible;
+}
+
+.music-logo {
+  position: relative;
+  gap: 12px;
+  left: -5px;
+  top: -5px;
+  display: flex;
+  align-items: center;
+  height: 38px;
+  text-decoration: none;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+.music-logo svg {
+  display: block;
+  background: transparent;
+  width: 40px;
+  height: 40px;
+}
+
+.music-logo::after {
+  content: "Music";
+  font-size: 35px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ---------------- Layer 2 ---------------- */
+
+.layer2 {
+  margin: 0px 25px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.form-control {
+  height: 50px;
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.form-control::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  bottom: 6px;
+  width: 3px;
+  opacity: 0;
+  border-radius: 2px;
+  transition: opacity 0.2s ease;
+}
+
+.form-control input {
+  height: 40px;
+  width: 230px;
+  background: #333;
+  border: 2px solid transparent;
+  outline: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 1rem;
+  padding: 0 10px;
+  text-indent: 20px;
+  transition: border-color 0.2s ease;
+  caret-color: transparent;
+  cursor: pointer;
+}
+
+.form-control input:is(:focus, :valid) {
+  background: #444;
+  padding: 6px 10px 0;
+  border-color: rgb(30, 0, 255);
+}
+
+.form-control label {
+  position: absolute;
+  left: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.9rem;
+  pointer-events: none;
+  color: #8c8c8c;
+  transition: all 0.1s ease;
+}
+
+.form-control input:is(:focus, :valid)~label {
+  font-size: 0.75rem;
+  transform: translateY(-100%);
+}
+
+.search-svg {
+  position: absolute;
+  background: transparent;
+  top: 50%;
+  left: 12px;
+  width: 16px;
+  height: 16px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* ================= SEARCH BAR COLLAPSE ================= */
+
+/* hide input & label when sidebar is closed */
+#sidebar.close .form-control input,
+#sidebar.close .form-control label {
+  opacity: 0;
+  width: 0;
+  padding: 0;
+  pointer-events: none;
+}
+
+/* keep only the search icon visible */
+#sidebar.close .form-control {
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* center the magnifying glass */
+#sidebar.close .search-svg {
+  left: 50%;
+  transform: translate(-30%, 10%);
+  fill: rgb(255, 255, 255);
+}
+
+
+/* ---------------- Sidebar ---------------- */
+
+#sidebar {
+  box-sizing: border-box;
+  height: 100vh;
+  width: 320px;
+  padding: 5px 1em;
+  background-color: var(--base-clr);
+  border-right: 1px solid var(--line-clr);
+  position: sticky;
+  top: 0;
+  align-self: start;
+  transition: 300ms ease-in-out;
+  overflow: hidden;
+  text-wrap: nowrap;
+  
+}
+
+#sidebar.close {
+  padding: 5px;
+  width: 60px;
+}
+
+#sidebar ul {
+  list-style: none;
+}
+
+#sidebar>ul>li:first-child {
+  margin-bottom: 16px;
+}
+
+#sidebar ul li.active a {
+  color: var(--accent-clr);
+}
+
+#sidebar ul li.active a svg {
+  fill: var(--accent-clr);
+}
+
+#sidebar a,
+#sidebar .dropdown-btn,
+#sidebar .logo {
+  border-radius: .5em;
+  padding: .85em;
+  text-decoration: none;
+  color: var(--text-clr);
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.dropdown-btn {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+#sidebar svg {
+  flex-shrink: 0;
+  fill: var(--text-clr);
+}
+
+#sidebar a span,
+#sidebar .dropdown-btn span {
+  flex-grow: 1;
+}
+
+#sidebar a:hover,
+#sidebar .dropdown-btn:hover {
+  background-color: var(--hover-clr);
+}
+
+#sidebar .sub-menu {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: 300ms ease-in-out;
+  padding-left: 19px;
+}
+
+#sidebar .sub-menu>div {
+  overflow: hidden;
+}
+
+#sidebar .sub-menu.show {
+  grid-template-rows: 1fr;
+}
+
+.dropdown-btn svg {
+  transition: 200ms ease;
+}
+
+.rotate svg:last-child {
+  rotate: 180deg;
+}
+
+#sidebar .sub-menu a {
+  padding-left: 2em;
+}
+
+
+
+#toggle-btn {
+  position: absolute;
+  background: none;
+  padding: 0.6em;
+  border: none;
+  border-radius: .5em;
+  right: 24px;
+  top: 3%;
+  transform: translateY(-50%);
+  margin-top: 10px;
+
+  svg {
+    transition: rotate 150ms ease;
+  }
+}
+
+@media (max-width: 800px) {
+
+  /* ===============================
+     RESET DESKTOP GRID LAYOUT
+  =============================== */
+  body {
+    display: block !important;
+  }
+
+  /* ===============================
+     FORCE SIDEBAR TO BOTTOM
+  =============================== */
+  #sidebar {
+    position: fixed !important;
+    bottom: 0 !important;
+    top: auto !important;
+    left: 0;
+
+    width: 100% !important;
+    height: 60px !important;
+
+    background: var(--base-clr);
+    border-top: 1px solid var(--line-clr);
+    border-right: none !important;
+
+    z-index: 9999;
+
+    grid-column: unset !important;
+    grid-row: unset !important;
+    transform: none !important;
+  }
+
+  /* ===============================
+     BOTTOM NAV LAYOUT
+  =============================== */
+  #sidebar>ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  #sidebar ul li {
+    flex: 1;
+    height: 100%;
+  }
+
+  #sidebar ul a,
+  #sidebar ul .dropdown-btn {
+    width: 100%;
+    height: 100%;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 0;
+  }
+
+  /* ===============================
+     HIDE DESKTOP CONTENT
+  =============================== */
+  .layer1,
+  .layer2,
+  #sidebar>ul>li:first-child,
+  #sidebar ul li span,
+  .dropdown-btn svg:last-child,
+  #sidebar .sub-menu {
+    display: none !important;
+  }
+
+  /* ===============================
+     PAGE CONTENT SPACING
+  =============================== */
+  main {
+    padding-bottom: 80px !important;
+  }
+
+  #sidebar svg {
+    fill: currentColor !important;
+  }
+
+  /* active item color */
+  #sidebar ul li.active>a,
+  #sidebar ul li.active>.dropdown-btn {
+    color: var(--accent-clr) !important;
+    background: none;
+  }
+}
+
+
+
+
+/* ================= KEEP MUSIC LOGO ON CLOSE ================= */
+
+/* hide text when sidebar is closed */
+#sidebar.close .music-logo::after {
+  opacity: 0;
+  width: 0;
+  overflow: hidden;
+}
+
+/* center the logo when sidebar is closed */
+#sidebar.close .music-logo {
+  justify-content: center;
+  width: 100%;
+}
+
+/* ensure logo icon always visible */
+#sidebar.close .music-logo svg {
+  width: 36px;
+  height: 36px;
+}
+
+#toggle-btn svg {
+  transition: rotate 150ms ease;
+}
+
+/* ---------------- Main ---------------- */
+
+main {
+  padding: min(30px, 7%);
+  overflow-x: hidden;
+  scrollbar-width: none;
+}
+
+main p {
+  color: var(--secondary-text-clr);
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+.container {
+  border: 1px solid var(--line-clr);
+  border-radius: 1em;
+  margin-bottom: 20px;
+  padding: min(3em, 15%);
+}
+
+/* ---------------- Mobile ---------------- */
+
+@media(max-width: 380px) {
+  body {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 2em 1em 60px 1em;
+  }
+
+  .container {
+    border: none;
+    padding: 0;
+  }
+
+  #sidebar {
+    height: 60px;
+    width: 100%;
+    border-right: none;
+    border-top: 1px solid var(--line-clr);
+    padding: 0;
+    position: fixed;
+    bottom: 0;
+  }
+}
+
+
+
+#sidebar>ul>li:first-child {
+  position: relative;
+  height: auto;
+  margin-bottom: 12px;
+}
+
+#sidebar.close #toggle-btn {
+  right: 50%;
+  left: auto;
+  transform: translate(60%, -50%);
+}
+
+.active {
+  margin-top: 1px;
+}
+
+/* ==========================
+   CAROUSEL STYLING
+   ========================== */
+.carousel {
+  width: 100%;
+  padding-top: 20px;
+  padding-left: 0 !important;
+  padding-right: 0;
+  overflow-x: auto;
+  margin: 0 auto;
+  display: flex;
+  gap: 1rem;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  anchor-name: --carousel;
+}
+
+.carousel-l2 {
+  width: 100%;
+  padding-left: 0 !important;
+  padding-right: 0;
+  overflow-x: auto;
+  margin: 0 auto;
+  display: flex;
+  gap: 1rem;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  anchor-name: --carousel;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-l2::-webkit-scrollbar {
+  display: none;
+}
+
+/* ==========================
+   CARDS INSIDE CAROUSEL
+   ========================== */
+.carousel .card {
+  scroll-snap-align: start;
+  flex-direction: column;
+  flex: 0 0 14rem;
+  background-color: #11121a;
+  padding: 0.75rem;
+  border-radius: 12px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  transition: all 250ms ease;
+}
+
+.carousel-l2 .card {
+  scroll-snap-align: start;
+  flex-direction: column;
+  flex: 0 0 14rem;
+  background-color: #11121a;
+  padding: 0.75rem;
+  border-radius: 12px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  transition: all 250ms ease;
+}
+
+/* Card images */
+.cards {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  transition: all 250ms ease;
+}
+
+.card {
+  min-width: 0;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+
+/* Card text */
+.card p {
+  padding-top: 15px;
+  padding-bottom: 5px;
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: 1.2rem;
+  margin: 0;
+  letter-spacing: -1px;
+  font-weight: 600;
+  width: 100%;
+  color: #fff;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  transition: all 250ms ease;
+}
+
+p:hover {
+  text-decoration: underline;
+}
+
+/* Card links */
+.card a {
+  font-family: Montserrat, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 2px;
+  color: #b3b3b3;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================
+   RESPONSIVE
+   ========================== */
+@media (max-width: 600px) {
+
+  /* REMOVE SIDEBAR LAYOUT EFFECT */
+  body {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* MAIN FULL WIDTH */
+  main {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0 12px 80px;
+    overflow-x: hidden;
+  }
+
+  .music-showall {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 70px 12px;
+  }
+
+  main.music-showall {
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 88px;
+    box-sizing: border-box;
+  }
+
+  .music-grids {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  /* CARD FIX */
+  .music-cards {
+    width: 100%;
+    padding: 12px;
+    padding-left: 1px;
+    box-sizing: border-box;
+  }
+
+  .card,
+  .music-cards {
+    width: 100%;
+    overflow: hidden;
+  }
+
+
+  .music-cards img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .music-cards h4 {
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  .Artists a {
+    font-size: 12px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 800px) {
+
+  #sidebar ul li a[href="calendar.html"] svg {
+    display: none;
+    /* hide calendar icon */
+  }
+
+  #sidebar ul li a[href="calendar.html"]::before {
+    content: "";
+    width: 24px;
+    height: 24px;
+    background: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M9.5 3a6.5 6.5 0 0 1 5.15 10.47l5.44 5.44-1.42 1.42-5.44-5.44A6.5 6.5 0 1 1 9.5 3Zm0 2a4.5 4.5 0 1 0 0 9a4.5 4.5 0 0 0 0-9Z'/%3E%3C/svg%3E") no-repeat center;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M9.5 3a6.5 6.5 0 0 1 5.15 10.47l5.44 5.44-1.42 1.42-5.44-5.44A6.5 6.5 0 1 1 9.5 3Zm0 2a4.5 4.5 0 1 0 0 9a4.5 4.5 0 0 0 0-9Z'/%3E%3C/svg%3E") no-repeat center;
+  }
+}
+
+/* ==========================
+   MAIN CONTAINER
+   ========================== */
+.main-container {
+  margin-left: 0px;
+  padding-left: 0px;
+  background: linear-gradient(180deg, #2c2e3b 10%, #121212 60%);
+  height: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* ==========================
+   SIDEBAR RELATED CARD STYLING
+   ========================== */
+
+#sidebar.close~main .carousel,
+.carousel-l2 {
+  padding-left: 10px !important;
+  width: calc(99% - -10px);
+}
+
+#sidebar:not(.close)~main .card {
+  flex: 0 0 calc((100% - 5rem) / 6);
+}
+
+#sidebar.close~main .card {
+  flex: 0 0 calc((90% - 1rem) / 5.5);
+}
+
+.section-header {
+  padding-left: 1rem;
+  padding: 1.5rem 0 0.5rem 0;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(180deg, #2c2e3b 10%, #121212 60%);
+}
+
+.section-header-l2 {
+  padding: 3rem 1rem 0.5rem;
+  margin-bottom: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#sidebar.close~main .section-header-l2 {
+  width: calc(100% - 10px);
+  margin-left: auto;
+  margin-right: 0;
+}
+
+#sidebar.close~main .section-header {
+  width: calc(100% - 10px);
+  margin-left: auto;
+  margin-right: 0;
+}
+
+#sidebar:not(.close)~main .section-header {
+  width: calc(100% - 10px);
+  margin-left: auto;
+  margin-right: 0;
+}
+
+#sidebar:not(.close)~main .section-header-l2 {
+  width: calc(100% - 10px);
+  margin-left: auto;
+  margin-right: 0;
+}
+
+#sidebar.close~main p {
+  font-size: 1.2rem;
+}
+
+#sidebar.close~main .Artists a {
+  font-size: 1rem !important;
+}
+
+.section-header h2 {
+  font-family: Montserrat, sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+
+.section-header-l2 h2 {
+  font-family: Montserrat, sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.section-actions {
+  margin-left: auto;
+  margin-top: -4px;
+  margin-right: 115px;
+  margin-bottom: -48px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-actions-l2 {
+  margin-left: auto;
+  margin-top: -4px;
+  margin-right: 115px;
+  margin-bottom: -48px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.more-link {
+  order: 1;
+  margin-left: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+
+.more-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.card:hover {
+  background-color: rgb(32, 32, 37);
+}
+
+.more-link2 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  position: static;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.more-link2:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+
+
+
+
+
+.music-showall {
+  flex: 1;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  background-color: #11121a;
+}
+
+/* ================================
+   PAGE HEADER
+================================ */
+.music-header {
+  top: 0;
+  padding-bottom: 10px;
+  padding-left: 15px;
+}
+
+.music-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+}
+
+/* ================================
+   GRID LAYOUT (SPOTIFY STYLE)
+================================ */
+.music-grids {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+/* ================================
+   ALBUM CARD
+================================ */
+.music-cards {
+  background: #11121a;
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.music-cards:hover {
+  background: #222533;
+}
+
+/* ================================
+   ALBUM IMAGE
+================================ */
+.music-cards img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ================================
+   ALBUM TEXT
+================================ */
+.music-cards h4 {
+  margin-top: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.music-cards a {
+  margin-top: 4px;
+  font-size: 1.1rem;
+  color: #b3b3b3;
+  text-decoration: none;
+}
+
+.music-cards a:hover {
+  text-decoration: underline;
+}
+
+/* ================================
+   SCROLLBAR
+================================ */
+.music-showall::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+.music-showall::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.music-showall::-webkit-scrollbar-thumb {
+  background: #3a3a3a;
+  border-radius: 10px;
+}
+
+.music-showall::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* ================================
+   RESPONSIVE TWEAKS
+================================ */
+@media (max-width: 300px) {
+  .music-showall {
+    padding: 20px;
+  }
+
+  .music-grids {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 300px) {
+  #sidebar {
+    display: none;
+  }
+
+  .music-showall {
+    padding: 16px;
+  }
+
+  .music-grids {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+  }
+}
+
+.section-header,
+.section-header-l2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.section-header h2,
+.section-header-l2 h2 {
+  min-width: 0;
+  flex: 1;
+}
+
+.section-actions--top {
+  position: absolute;
+  top: 58px;
+  right: -75px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-actions--bottom {
+  position: sticky;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 50;
+  margin-top: -50px;
+  transform: translateX(100px);
+}
+
+.arrow-btn.left {
+  order: 2;
+}
+
+.arrow-btn.right {
+  order: 3;
+}
+
+
+
+.arrow-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: #7c7e88;
+  color: #fff;
+  font-size: 1.6rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrow-btn:hover {
+  background: #222533;
+}
+
+@media (max-width: 768px) {
+  .arrow-btn {
+    display: none;
+  }
+}
+
+
+.add-btn {
+  position: absolute;
+  top: 8px;
+  
+  right: 8px;
+
+  background: rgba(68, 74, 237);
+  color: #fff;
+
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 5;
+
+  box-shadow: 0 6px 16px rgba(94, 99, 255, 0.45);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(94, 99, 255, 0.2);
+}
+
+
+.card {
+  position: relative;
+}
+
+/* 3 DOT MENU */
+.menu-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: transparent;
+  color: white;
+  font-size: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.menu {
+  position: absolute;
+  top: 36px;
+  right: 8px;
+  background: #1e1e1e;
+  border-radius: 6px;
+  display: none;
+  z-index: 10;
+}
+
+.menu button {
+  background: none;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.menu button:hover {
+  background: #333;
+}
+
+.Artists {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.Artists a {
+  display: inline;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* ===========================
+   Responsive
+   =========================== */
+@media (max-width: 600px) {
+
+  .carousel {
+    gap: 1px !important;
+    scroll-snap-type: none !important;
+    box-sizing: border-box;
+  }
+
+  .carousel-l2 {
+    gap: 1px !important;
+    scroll-snap-type: none !important;
+    box-sizing: border-box;
+  }
+
+  .carousel,
+  .carousel-l2 .card {
+    flex: unset !important;
+    width: 100% !important;
+    padding: 10px !important;
+  }
+
+  .card img {
+    width: 100% !important;
+    aspect-ratio: 1 / 1 !important;
+    object-fit: cover !important;
+    border-radius: 10px !important;
+  }
+
+  .card p,
+  .music-cards h4 {
+    font-size: 14px !important;
+    line-height: 1.3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .Artists {
+    display: block !important;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .Artists a {
+    font-size: 12px !important;
+    white-space: nowrap;
+  }
+
+  .add-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+    bottom: 8px;
+    right: 8px;
+  }
+
+  :root {
+    --page-gutter: 12px;
+  }
+
+  main {
+    padding: 0 var(--page-gutter) 80px;
+  }
+
+  .section-header,
+  .section-header-l2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    margin-left: 0px !important;
+    gap: 12px;
+  }
+
+  .section-header h2 {
+    white-space: nowrap;
+    font-size: 1.3rem;
+    line-height: 1.2;
+    flex-shrink: 0;
+    position: relative;
+    bottom: -15px;
+    left: 20px;
+  }
+
+  .section-header-l2 h2 {
+    white-space: nowrap;
+    font-size: 1.3rem;
+    line-height: 1.2;
+    flex-shrink: 0;
+    margin-bottom: 4px;
+    margin-left: 9px;
+    position: relative;
+    left: 10px;
+  }
+
+  .more-link {
+    flex-shrink: 1;
+    white-space: nowrap;
+    position: relative;
+    left: 30px;
+    bottom: 20px;
+  }
+
+  .more-link2 {
+    flex-shrink: 1;
+    white-space: nowrap;
+    position: relative;
+    left: 85px;
+    bottom: 23.5px;
+  }
+}
+
+/* ===============================
+    MOBILE SWIPE
+================================ */
+@media (max-width: 768px) {
+
+  .carousel {
+    display: flex !important;
+    flex-direction: row;
+    gap: 14px;
+
+    overflow-x: auto !important;
+    overflow-y: hidden;
+
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+
+  }
+
+  .carousel-l2 {
+    display: flex !important;
+    flex-direction: row;
+    gap: 14px;
+
+    overflow-x: auto !important;
+    overflow-y: hidden;
+
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+
+    padding-right: 10px !important;
+    padding-left: 10px !important;
+  }
+
+  .section-header-l2 {
+    padding-left: 1rem;
+    padding: 1.5rem 0 0rem 0;
+    margin-bottom: 1px;
+    display: flex;
+    align-items: center;
+  }
+
+  /* hide scrollbar */
+  .carousel::-webkit-scrollbar {
+    display: none;
+  }
+
+  .carousel-l2::-webkit-scrollbar {
+    display: none;
+  }
+
+  .carousel .card {
+    flex: 0 0 45% !important;
+    scroll-snap-align: start;
+
+    padding: 10px;
+    border-radius: 12px;
+  }
+
+  .carousel-l2 .card {
+    flex: 0 0 45% !important;
+    scroll-snap-align: start;
+
+    padding: 10px;
+    border-radius: 12px;
+  }
+
+  .card img.cards {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  /* titles */
+  .card p {
+    font-size: 15px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* artists */
+  .Artists {
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* hide arrows on mobile */
+  .arrow-btn {
+    display: none;
+  }
+}
+
+.add-btn-more1 {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+
+  background: rgb(68, 74, 237);
+  color: #fff;
+
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 10;
+  box-shadow: 0 6px 16px rgba(94, 99, 255, 0.45);
+
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+
+  transform: translateZ(0);
+  will-change: transform;
+  backface-visibility: hidden;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-btn-more1:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(94, 99, 255, 0.2);
+}
+
+.more-card {
+  position: relative;
+  min-width: 0;
+  background: #11121a;
+  border-radius: 12px;
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+  isolation: isolate;
+}
+
+.more-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.more-card h4 {
+  padding-top: 15px;
+  padding-bottom: -1px;
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: 1rem;
+  margin: 0;
+  letter-spacing: -0.5px;
+  font-weight: 600;
+  width: 100%;
+  color: #fff;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  transition: all 250ms ease;
+}
+
+.more-card a {
+  font-family: Montserrat, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 1px;
+  color: #b3b3b3;
+}
+
+.more-card a:hover {
+  text-decoration: underline;
+}
+
+.more-card:hover {
+  background: #222533;
+}
+
+
+
+
+.album-card {
+  cursor: pointer;
+}
+
+.album-card:hover img {
+  transform: scale(1.03);
+  transition: transform 0.1s ease;
+}
+
+.album-hero {
+  display: flex;
+  gap: 32px;
+  padding: 40px;
+  min-height: 340px;
+}
+
+.album-header {
+  background: linear-gradient(to bottom,
+      #4b4bff 0%,
+      #1a1a1a 70%,
+      #121212 100%);
+  padding: 40px;
+  transition: background 0.6s ease;
+}
+
+.album-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  margin-bottom: 70px;
+}
+
+.album-type {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.album-hero img {
+  width: 270px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, .6);
+}
+
+.album-info h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+#album-artist {
+  margin-top: 15px;
+}
+
+.album-actions {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.track-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 1px;
+  padding: 12px 2px;
+  border-radius: 8px;
+}
+
+#artist-thumb {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.track-info {
+  font-size: 0.9rem;
+  color: #e5e5e5;
+  position: relative;
+  top: 5px;
+}
+
+.track-info span {
+  opacity: 0.7;
+  margin-left: 6px;
+}
+
+#album-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+
+@media (max-width: 768px) {
+
+  body.album-page {
+    background: linear-gradient(180deg,
+        #5e63ff 0%,
+        #0f0f0f 75%);
+    min-height: 100vh;
+  }
+
+  main {
+    padding: 0;
+  }
+  .album-hero {
+    padding: 90px 20px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  #album-img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 28px 60px rgba(0, 0, 0, 0.6);
+    margin-bottom: 26px;
+  }
+  .album-info {
+    max-width: 95%;
+
+  }
+  .album-type {
+    display: inline-block;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #e0e0ff;
+    margin-bottom: 10px;
+  }
+
+  #album-title {
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+
+  #album-artist {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--accent-clr);
+  }
+
+  .track-info {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #ffffffed;
+  }
+
+  #artist-thumb {
+    display: none;
+  }
+
+  .album-hero:active {
+    transform: scale(0.98);
+    transition: transform 0.1s ease;
+  }
+}
+
+
+.album-top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 48px;
+  z-index: 1500;
+
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+  background: none;
+}
+
+.album-top-bar-2 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 48px;
+  z-index: 1500;
+  background-color: var(--base-clr);
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+
+@media (max-width: 768px) {
+  #player-panel video {
+    display: none;
+  }
+
+  #player-resizer {
+    display: none;
+  }
+
+  #player-panel {
+    display: none;
+  }
+
+}
+
+@media (max-width: 1200px) {
+  #player-panel video {
+    display: none;
+  }
+}
+
+
+
+
+.album-top-bar.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-back-btn {
+  position: fixed;
+  top: 10px;
+  left: 16px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  z-index: 1600;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-back-btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+.mobile-back-btn.scrolled {
+  transform: translateY(-3px);
+}
+
+@media (min-width: 769px) {
+
+  .album-top-bar,
+  .mobile-back-btn {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) {
+
+  .album-top-bar-2,
+  .mobile-back-btn {
+    display: none;
+  }
+}
+
+.album-top-bar.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (max-width: 768px) {
+  .mobile-back-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+
+
+
+
+
+
+
+
+/* =========================================
+   TABLET + SMALL LAPTOP (768px – 1500px)
+========================================= */
+@media (min-width: 768px) and (max-width: 1500px) {
+
+  main {
+    padding: 24px 24px 24px 36px;
+    overflow-x: hidden;
+  }
+
+  /* =====================
+     SIDEBAR
+  ===================== */
+  #sidebar {
+    width: 260px;
+  }
+
+  #sidebar.close {
+    position: absolute;
+    left: 0;
+    width: 60px;
+    z-index: 1000;
+  }
+
+  #sidebar.close~main {
+    grid-column: 1 / -1;
+    padding-left: 84px;
+  }
+
+  #sidebar:not(.close)~main {
+    padding-left: 36px;
+  }
+
+  .section-actions--bottom {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 50;
+    margin-top: -50px;
+    transform: translateX(-6px);
+  }
+
+
+  /* =====================
+     SEARCH BAR (FIXED – RESPONSIVE, NO SHIFT)
+  ===================== */
+  .form-control {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .form-control input {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* =====================
+     SECTION HEADERS
+  ===================== */
+  .section-header,
+  .section-header-l2 {
+    padding-inline: 1rem;
+  }
+
+  .section-header h2,
+  .section-header-l2 h2 {
+    font-size: 1.3rem;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .section-actions,
+  .section-actions-l2 {
+    margin: 0;
+    position: static;
+  }
+
+  /* =====================
+     CAROUSEL
+  ===================== */
+  .carousel {
+    gap: 16px;
+    padding-inline: 12px;
+  }
+
+  .carousel-l2 {
+    gap: 16px;
+    padding-inline: 12px;
+  }
+
+  .carousel .card{
+    flex: 0 0 45% !important;
+    scroll-snap-align: start;
+
+    padding: 10px;
+    border-radius: 12px;
+  
+  }
+
+    .carousel-l2 .card{
+    flex: 0 0 45% !important;
+    scroll-snap-align: start;
+
+    padding: 10px;
+    border-radius: 12px;
+  
+  }
+
+  #sidebar:not(.close)~main .card {
+    flex: 0 0 calc((100% - 4rem) / 5);
+  }
+
+  #sidebar.close~main .card {
+    flex: 0 0 calc((100% - 2rem) / 5.5);
+  }
+
+  /* =====================
+     GRID ALBUM VIEW
+  ===================== */
+  .music-grids {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+  }
+
+  .music-cards h4 {
+    font-size: 16px;
+  }
+
+  .music-cards a {
+    font-size: 14px;
+  }
+
+    .music-grids {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  /* =====================
+     ALBUM PAGE
+  ===================== */
+  .album-header {
+    padding: 32px;
+    background: none;
+  }
+
+  .album-header,
+  .album-header * {
+    background-color: transparent !important;
+  }
+
+  .album-hero {
+    gap: 28px;
+    padding: 32px;
+  }
+
+  .album-hero img {
+    width: 240px;
+    height: 240px;
+  }
+
+  .album-info h1 {
+    font-size: 2.4rem;
+    line-height: 1.2;
+  }
+
+  #album-artist {
+    font-size: 1rem;
+  }
+
+  .album-page main {
+    background: #11121a;
+  }
+
+  /* =====================
+     TRACK INFO
+  ===================== */
+  .track-info {
+    font-size: 0.95rem;
+  }
+
+  #artist-thumb {
+    width: 32px;
+    height: 32px;
+  }
+
+  /* =====================
+     BUTTONS
+  ===================== */
+  .arrow-btn {
+    width: 34px;
+    height: 34px;
+    font-size: 1.4rem;
+  }
+
+  
+
+  /* =====================
+     MOBILE-ONLY OFF
+  ===================== */
+  .mobile-back-btn {
+    display: none;
+  }
+}
+@media (max-width: 800px) {
+  #sidebar {
+    position: fixed !important;
+    left: 0;
+    bottom: 0;
+    top: auto;
+
+    width: 100vw !important;
+    max-width: 100vw !important;
+
+    height: 60px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    box-sizing: border-box;
+    border-top: 1px solid var(--line-clr);
+    border-right: none;
+
+    z-index: 1000;
+  }
+}
+@media (min-width: 800px) and (max-width:913px) {
+
+  body.album-page {
+    background: linear-gradient(180deg,
+        #5e63ff 0%,
+        #0f0f0f 75%);
+    min-height: 100vh;
+  }
+
+  main {
+    padding: 0;
+  }
+
+  .album-hero {
+    padding: 90px 20px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  #album-img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 28px 60px rgba(0, 0, 0, 0.6);
+    margin-bottom: 26px;
+  }
+
+  .album-info {
+    max-width: 95%;
+
+  }
+  .album-type {
+    display: inline-block;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #e0e0ff;
+    margin-bottom: 10px;
+  }
+
+  #album-title {
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+
+  #album-artist {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--accent-clr);
+  }
+
+  .track-info {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #ffffffed;
+  }
+
+  #artist-thumb {
+    display: none;
+  }
+
+  .album-hero:active {
+    transform: scale(0.98);
+    transition: transform 0.1s ease;
+  }
+}
+@media (min-width: 1023px) and (max-width:1044px) {
+    #album-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+
+  #album-artist {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--accent-clr);
+  }
+
+  .track-info {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #ffffffed;
+  }
+
+   #artist-thumb {
+    display: none;
+  }
+}
+</style>
+<style>
+  /* ================================
+   SIDE PANEL BASE
+================================ */
+.layout {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+#sidebar {
+    width: 330px;
+    min-width: 60px;
+    max-width: 420px;
+    flex-shrink: 0;
+    transition: width 300ms ease-in-out;
+}
+
+/* Prevent animation during initial load */
+html.panel-preload #sidePanel {
+    transition: none !important;
+}
+
+
+.side-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+
+    width: 420px;
+    height: 100vh;
+
+    background: #121212;
+    color: #fff;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: -8px 0 24px rgba(0, 0, 0, .55);
+    z-index: 9999;
+
+    transform: translateX(100%);
+    transition: transform .3s ease, width .2s ease;
+    overflow: hidden;
+}
+
+.side-panel.open {
+    transform: translateX(0);
+}
+
+.side-panel.no-transition {
+    transition: none !important;
+}
+
+
+.side-rail {
+    position: fixed;
+    top: 0;
+    right: 0;
+
+    width: 46px;
+    height: 100vh;
+
+    background: rgba(18, 18, 18, .9);
+    border-left: 1px solid rgba(255, 255, 255, .08);
+    backdrop-filter: blur(6px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 9000;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .25s ease;
+}
+
+/* Arrow button */
+.rail-btn {
+    width: 32px;
+    height: 32px;
+
+    border-radius: 50%;
+    border: none;
+
+    background: #5e63ff;
+    color: #000;
+
+    font-size: 18px;
+    cursor: pointer;
+
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.rail-btn:hover {
+    transform: translateX(-3px);
+    opacity: 0.9;
+}
+
+/* 🔥 SHOW rail ONLY when panel is CLOSED */
+.side-panel:not(.open)+.side-rail {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+
+
+/* ================================
+   OPEN STATE
+================================ */
+.side-panel.open {
+    transform: translateX(0);
+}
+
+/* ================================
+   PANEL HEADER
+================================ */
+.panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 14px 16px;
+    background: #0d0d0d;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.panel-header h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Close button */
+.panel-header button {
+    background: none;
+    border: none;
+    color: #bbb;
+
+    font-size: 18px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.panel-header button:hover {
+    color: #ffffff;
+}
+
+/* ================================
+   PANEL CONTENT
+================================ */
+.panel-content {
+    flex: 1;
+    padding: 16px;
+
+    overflow-y: auto;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Custom scrollbar */
+.panel-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.panel-content::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 6px;
+}
+
+.panel-content::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* ================================
+   RESIZE HANDLE
+================================ */
+.panel-resize-handle {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 8px;
+    height: 100%;
+
+    cursor: ew-resize;
+    background: transparent;
+}
+
+/* Visual hint on hover */
+.panel-resize-handle:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* ================================
+   OPEN PANEL BUTTON
+================================ */
+.panel-open-btn {
+    position: absolute;
+    right: 12px;
+    bottom: 120px;
+
+    padding: 10px 14px;
+    font-size: 14px;
+
+    background: linear-gradient(180deg, #5e63ff 0%, #5e63ffab 80%);
+    color: #000;
+
+    border: none;
+    border-radius: 24px;
+
+    cursor: pointer;
+    z-index: 10000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+#sidebar.close .panel-open-btn {
+    display: none;
+}
+
+.side-panel {
+    --album-size: 320px;
+}
+
+.side-panel.open {
+    --album-size: min(90%, 420px);
+}
+
+.side-album {
+    position: relative;
+    width: 100%;
+    max-width: var(--album-size);
+    margin: 0 auto 16px;
+
+}
+
+.side-album img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+}
+
+
+.album-meta {
+    position: absolute;
+    bottom: -69px;
+    right: -17px;
+    width: 100%;
+    padding: 10px 16px;
+    background: rgba(17, 18, 26, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+
+    overflow: hidden;
+
+
+}
+
+.album-title-wrapper,
+.album-artists-wrapper {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    text-overflow: ellipsis;
+}
+
+.album-artists {
+    display: inline-block;
+    white-space: nowrap;
+    padding-right: 50px;
+    animation: pingPongPause 50s linear infinite;
+}
+
+/* Duplicate text for smooth scrolling if needed */
+.album-title::after,
+.album-artists::after {
+    content: attr(data-text);
+    padding-left: 50px;
+}
+
+/* Keyframes: scroll left, reverse, pause at start */
+@keyframes pingPongPause {
+    0% {
+        transform: translateX(0);
+        /* start */
+    }
+
+    40% {
+        transform: translateX(-50%);
+        /* scroll left */
+    }
+
+    60% {
+        transform: translateX(0);
+        /* scroll back to start */
+    }
+
+    100% {
+        transform: translateX(0);
+        /* pause at start */
+    }
+}
+
+
+
+
+
+.panel-open-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+/* ================================
+   MOBILE BEHAVIOR
+================================ */
+@media (max-width: 768px) {
+    .side-panel {
+        display: none;
+    }
+
+    .side-panel.open {
+        display: none;
+    }
+
+    .panel-resize-handle {
+        display: none;
+    }
+
+    .panel-open-btn {
+        display: none;
+    }
+
+    .panelbtn {
+        display: none;
+    }
+
+    .side-rail {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1500px) {
+    .side-panel {
+        display: none;
+    }
+
+    .side-panel.open {
+        display: none;
+    }
+
+    .panel-resize-handle {
+        display: none;
+    }
+
+    .panel-open-btn {
+        display: none;
+
+    }
+
+    .panelbtn {
+        display: none;
+    }
+
+    .side-rail {
+        display: none;
+    }
+
+
+}
+</style>
+
+<script>
+  // ---------------- SIDEBAR ----------------
+const toggleButton = document.getElementById('toggle-btn');
+const sidebar = document.getElementById('sidebar');
+
+document.addEventListener('DOMContentLoaded', () => {
+  const sidebarState = localStorage.getItem('sidebarState');
+
+  if (sidebarState === 'closed') {
+    sidebar.classList.add('close');
+    toggleButton.classList.add('rotate');
+  }
+  sidebar.style.visibility = 'visible';
+});
+
+function toggleSidebar() {
+  const isClosed = sidebar.classList.toggle("close");
+  toggleButton.classList.toggle("rotate");
+
+
+  localStorage.setItem("sidebarState", isClosed ? "closed" : "open");
+}
+
+
+function toggleSubMenu(button) {
+  const isMobile = window.matchMedia("(max-width: 800px)").matches;
+  const label = button.querySelector("span")?.innerText;
+
+  if (isMobile && label === "Library") {
+    window.location.href = "library.html";
+    return;
+  }
+
+  if (!button.nextElementSibling.classList.contains('show')) {
+    closeAllSubMenus();
+  }
+
+  button.nextElementSibling.classList.toggle('show');
+  button.classList.toggle('rotate');
+
+  if (sidebar.classList.contains('close')) {
+    sidebar.classList.remove('close');
+    toggleButton.classList.remove('rotate');
+    localStorage.setItem('sidebarState', 'open');
+  }
+}
+
+function closeAllSubMenus() {
+  Array.from(sidebar.getElementsByClassName('show')).forEach(ul => {
+    ul.classList.remove('show');
+    ul.previousElementSibling.classList.remove('rotate');
+  });
+}
+
+// ---------------- CAROUSEL ----------------
+document.querySelectorAll(".section-header, .section-header-l2").forEach(section => {
+  const carousel = section.nextElementSibling;
+  const leftBtn = section.querySelector(".arrow-btn.left");
+  const rightBtn = section.querySelector(".arrow-btn.right");
+
+  if (!carousel || !leftBtn || !rightBtn) return;
+
+  const scrollAmount = carousel.offsetWidth * 0.9;
+
+  leftBtn.addEventListener("click", () => {
+    carousel.scrollBy({ left: -scrollAmount, behavior: "smooth" });
+  });
+
+  rightBtn.addEventListener("click", () => {
+    carousel.scrollBy({ left: scrollAmount, behavior: "smooth" });
+  });
+});
+
+// ---------------- LIBRARY EDIT SYSTEM (FIXED LAYOUT) ----------------
+document.addEventListener("DOMContentLoaded", () => {
+  const items = document.querySelectorAll("main li[data-id]");
+  if (!items.length) return;
+
+  const isEditPage = location.pathname.toLowerCase().includes("edit");
+
+  let selected = JSON.parse(localStorage.getItem("libraryItems")) || [
+    "playlists", "artists", "albums", "songs", "podcasts",
+    "made-for-you", "music-videos", "genres",
+    "compilations", "composers", "download"
+  ];
+
+  if (isEditPage) {
+    items.forEach(li => {
+      const id = li.dataset.id;
+
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.checked = selected.includes(id);
+
+      // Create wrapper for clean alignment
+      const wrapper = document.createElement("div");
+      wrapper.className = "library-item";
+
+      // Move existing content into wrapper
+      while (li.firstChild) {
+        wrapper.appendChild(li.firstChild);
+      }
+
+      wrapper.prepend(checkbox);
+      li.appendChild(wrapper);
+
+      // Make entire row clickable
+      li.addEventListener("click", e => {
+        if (e.target.tagName !== "INPUT") {
+          checkbox.checked = !checkbox.checked;
+        }
+      });
+    });
+
+    document.getElementById("doneBtn")?.addEventListener("click", e => {
+      e.preventDefault();
+
+      selected = [...document.querySelectorAll(".library-item input[type=checkbox]")]
+        .filter(cb => cb.checked)
+        .map(cb => cb.closest("li").dataset.id);
+
+      localStorage.setItem("libraryItems", JSON.stringify(selected));
+      window.location.href = "library.html";
+    });
+  }
+
+  // Hide unselected items on normal library page
+  if (!isEditPage) {
+    items.forEach(li => {
+      if (!selected.includes(li.dataset.id)) {
+        li.style.display = "none";
+      }
+    });
+  }
+});
+
+// ---------------- DASHBOARD: ADD TO LIBRARY ----------------
+document.addEventListener('DOMContentLoaded', () => {
+  const dashboardAddButtons = document.querySelectorAll('.add-btn, .add-btn-more1');
+
+  dashboardAddButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const card = btn.closest('.card, .music-card, .more-card');
+      if (!card) return;
+
+      const album = {
+        title:
+          card.dataset.title ||
+          card.querySelector('p')?.textContent ||
+          card.querySelector('h4')?.textContent,
+
+        artist:
+          card.dataset.artist ||
+          Array.from(card.querySelectorAll('.Artists a'))
+            .map(a => a.textContent)
+            .join(', '),
+
+        img: card.dataset.img || card.querySelector('img')?.src
+      };
+
+      let library = JSON.parse(localStorage.getItem('myLibrary')) || [];
+
+      if (!library.some(a => a.title === album.title)) {
+        library.push(album);
+        localStorage.setItem('myLibrary', JSON.stringify(library));
+        btn.textContent = '✔';
+        btn.disabled = true;
+      }
+    });
+  });
+});
+document.querySelectorAll(".add-btn,.add-btn-more1, .menu-btn").forEach(btn => {
+  btn.addEventListener("click", e => e.stopPropagation());
+});
+
+// ---------------- LIBRARY PAGE: RENDER MUSIC GRID ----------------
+document.addEventListener('DOMContentLoaded', () => {
+  const musicGrid = document.querySelector('.music-grid');
+  if (!musicGrid) return;
+
+  musicGrid.innerHTML = '';
+  const library = JSON.parse(localStorage.getItem('myLibrary')) || [];
+
+  library.forEach(album => {
+    const card = document.createElement('div');
+    card.classList.add('music-card');
+
+    card.innerHTML = `
+      <img src="${album.img}" alt="${album.title}">
+      <h4>${album.title}</h4>
+      <div class="artists">
+        <a href="#">${album.artist}</a>
+      </div>
+      <button class="menu-btn">&#8942;</button>
+      <div class="menu">
+        <button class="remove-btn">Remove from Library</button>
+      </div>
+    `;
+
+    card.querySelector('.remove-btn').addEventListener('click', () => {
+      const updated = library.filter(a => a.title !== album.title);
+      localStorage.setItem('myLibrary', JSON.stringify(updated));
+      card.remove();
+    });
+
+    musicGrid.appendChild(card);
+  });
+});
+
+// ---------------- MENU TOGGLE ----------------
+document.addEventListener("click", e => {
+  document.querySelectorAll(".card, .music-card").forEach(card => {
+    const btn = card.querySelector(".menu-btn");
+    if (btn && btn.contains(e.target)) {
+      e.stopPropagation();
+      card.classList.toggle("show-menu");
+    } else {
+      card.classList.remove("show-menu");
+    }
+  });
+});
+
+
+document.querySelectorAll(".album-card").forEach(card => {
+  card.addEventListener("click", e => {
+
+    if (e.target.closest(".add-btn, .menu-btn, .menu")) return;
+
+    const album = {
+      img: card.dataset.img,
+      title: card.dataset.title,
+      artist: card.dataset.artist,
+      artistImg: card.dataset.artistImg || "",
+      type: card.dataset.type || "Album",
+      year: card.dataset.year || ""
+    };
+
+    // Safety check (prevents broken album pages)
+    if (!album.img || !album.title) {
+      console.warn("Incomplete album data", album);
+      return;
+    }
+
+    localStorage.setItem("currentAlbum", JSON.stringify(album));
+    window.location.href = "album.html";
+  });
+});
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  if (!document.body.classList.contains("album-page")) return;
+
+  const album = JSON.parse(localStorage.getItem("currentAlbum"));
+
+  if (!album) {
+    window.location.href = "dashboard.html";
+    return;
+  }
+
+  const img = document.getElementById("album-img");
+  const title = document.getElementById("album-title");
+  const type = document.getElementById("album-type");
+
+  // NEW elements (Spotify-style row)
+  const artistThumb = document.getElementById("artist-thumb");
+  const trackInfo = document.getElementById("track-info");
+
+  if (img) {
+    img.crossOrigin = "anonymous"; // IMPORTANT
+    img.src = album.img;
+
+    img.onload = () => {
+      setGradientFromImage(img);
+    };
+  }
+
+  if (title) title.textContent = album.title;
+  if (type) type.textContent = album.type;
+
+  if (artistThumb && album.artistImg) {
+    artistThumb.src = album.artistImg;
+  }
+
+  if (trackInfo) {
+    trackInfo.innerHTML = `
+      <strong>${album.artist}</strong>
+      <span>• ${album.title}</span>
+      <span>• ${album.year}</span>
+      <span>• 3:51</span>
+      <span>• 89,228,031</span>
+    `;
+  }
+
+  document.title = album.title;
+});
+// ---------------- BACK BUTTON ----------------
+function goBack() {
+  if (window.history.length > 1) {
+    window.history.back();
+  } else {
+    window.location.href = "dashboard.html";
+  }
+}
+
+// ---------------- ELEMENTS ----------------
+const topBar = document.querySelector(".album-top-bar");
+const backBtn = document.querySelector(".mobile-back-btn"); // single button inside top bar
+
+// Scroll fade settings
+const fadeStart = 0;   // scrollY where fade starts
+const fadeEnd = 120;   // scrollY where top bar becomes fully opaque
+
+// ---------------- SCROLL EVENT ----------------
+window.addEventListener("scroll", () => {
+  const scrollY = window.scrollY;
+
+  // Gradually fade in the top bar
+  let opacity = 0;
+  if (scrollY > fadeStart) {
+    opacity = Math.min((scrollY - fadeStart) / (fadeEnd - fadeStart), 1);
+  }
+
+  topBar.style.opacity = opacity;
+  topBar.style.pointerEvents = opacity > 0 ? "auto" : "none";
+
+  // Optional subtle button movement (optional)
+  backBtn.style.transform = `translateY(${Math.min(scrollY / 5, -1)}px)`;
+}, { passive: true });
+
+// ---------------- GRADIENT LOGIC ----------------
+function setGradientFromImage(imgEl) {
+  const canvas = document.createElement("canvas");
+  const ctx = canvas.getContext("2d");
+
+  canvas.width = imgEl.naturalWidth;
+  canvas.height = imgEl.naturalHeight;
+
+  ctx.drawImage(imgEl, 0, 0);
+
+  const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+
+  let r = 0, g = 0, b = 0, count = 0;
+  for (let i = 0; i < imageData.length; i += 40) {
+    r += imageData[i];
+    g += imageData[i + 1];
+    b += imageData[i + 2];
+    count++;
+  }
+
+  r = Math.floor(r / count);
+  g = Math.floor(g / count);
+  b = Math.floor(b / count);
+
+  // Album background
+  const header = document.querySelector(".album-header");
+  if (header) {
+    header.style.background = `
+      linear-gradient(
+        to bottom,
+        rgb(${r}, ${g}, ${b}) 0%,
+        rgba(${r}, ${g}, ${b}, 0.6) 40%,
+        rgba(${r}, ${g}, ${b}, 0) 100%
+      )
+    `;
+  }
+
+  // Top nav bar gradient
+  if (topBar) {
+    topBar.style.background = `
+      linear-gradient(
+        to bottom,
+        rgb(${r}, ${g}, ${b}) 100%,
+        rgba(${r}, ${g}, ${b}, 0.6) 100%,
+        rgba(${r}, ${g}, ${b}, 1) 100%
+      )
+    `;
+  }
+}
+
+// ---------------- INITIALIZE ----------------
+const albumCover = document.getElementById("album-cover");
+if (albumCover.complete) {
+  setGradientFromImage(albumCover);
+} else {
+  albumCover.addEventListener("load", () => setGradientFromImage(albumCover));
+}
+
+// Optional: update page title
+document.title = albumCover?.alt || "Album";
+
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const sidePanel = document.getElementById("sidePanel");
+    const openBtn = document.getElementById("openBtn");
+    const closeBtn = document.getElementById("closeBtn");
+    const resizeHandle = document.getElementById("resizeHandle");
+    const sideRail = document.getElementById("sideRail");
+
+    if (!sidePanel || !openBtn || !closeBtn || !resizeHandle) return;
+
+    // 🔒 Disable transitions initially
+    document.documentElement.classList.add("panel-preload");
+
+    /* ===============================
+       RESTORE STATE BEFORE PAINT
+    =============================== */
+    const isOpen = localStorage.getItem("sidePanelOpen") === "true";
+
+    if (isOpen) {
+        sidePanel.classList.add("open");
+        sidePanel.style.width = "";
+    }
+
+    // ✅ Re-enable transitions AFTER layout settles
+    requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+            document.documentElement.classList.remove("panel-preload");
+        });
+    });
+
+    /* ===============================
+       OPEN
+    =============================== */
+    openBtn.addEventListener("click", () => {
+        sidePanel.classList.add("open");
+        localStorage.setItem("sidePanelOpen", "true");
+        sidePanel.style.width = "";
+    });
+
+    sideRail.addEventListener("click", () => {
+        sidePanel.style.width = "";
+        sidePanel.classList.add("open");
+        localStorage.setItem("sidePanelOpen", "true");
+    });
+
+    /* ===============================
+       CLOSE
+    =============================== */
+    closeBtn.addEventListener("click", () => {
+        sidePanel.classList.remove("open");
+        localStorage.setItem("sidePanelOpen", "false");
+    });
+
+    /* ===============================
+       RESIZE (UNCHANGED)
+    =============================== */
+    let isResizing = false;
+
+    resizeHandle.addEventListener("mousedown", () => {
+        isResizing = true;
+        sidePanel.classList.add("no-transition");
+        document.body.style.cursor = "ew-resize";
+        document.body.style.userSelect = "none";
+    });
+
+    document.addEventListener("mousemove", (e) => {
+        if (!isResizing) return;
+        const newWidth = window.innerWidth - e.clientX;
+        if (newWidth >= 240 && newWidth <= 500) {
+            sidePanel.style.width = `${newWidth}px`;
+        }
+    });
+
+    document.addEventListener("mouseup", () => {
+        if (!isResizing) return;
+        isResizing = false;
+        sidePanel.classList.remove("no-transition");
+        document.body.style.cursor = "";
+        document.body.style.userSelect = "";
+    });
+});
+
+</script>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beatflow Login Page</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="login.js"></script>
+
+</head>
+
+<body>
+
+  <!-- <nav>
+  <a class=logo href="#"><img src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/images/LOGO%20(1).png" alt="">
+   </a>
+</nav> -->
+  <div class="mobile-logo-wrapper">
+    <img class="mobile-logo"
+      src="https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/images/LOGO%20(1).png"
+      alt="Beatflow Logo" />
+  </div>
+
+  <div class="form-wrapper">
+    <h2>Sign In</h2>
+    <form action="/login" method="POST">
+      <div class="form-control">
+        <input type="email" name="email" id="email" required>
+        <label>Email or phone number</label>
+      </div>
+      <div class="form-control">
+        <input type="password" name="password" id="password" required>
+        <label>Password</label>
+      </div>
+      <button type="submit">Sign In</button>
+      <div class="form-help">
+        <div class="remember-me">
+          <input type="checkbox" id="remember-me">
+          <label for="remember-me">Remember me</label>
+        </div>
+        <a href="#">Need help?</a>
+      </div>
+    </form>
+    <p>New to Beatflow?&nbsp&nbsp<a href="/register" style="color: #f6f7ff;">Register</a></p>
+    <small>
+      This page is protected by Google reCAPTCHA to ensure you're not a bot.
+      <a href="#">Learn more.</a>
+    </small>
+  </div>
+
+</body>
+
+</html>
+
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap");
+
+  /* ===============================
+   RESET
+================================ */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+  }
+
+  /* ===============================
+   BODY + BACKGROUND BASE
+================================ */
+  body {
+    background: #000;
+    position: relative;
+    /* REQUIRED */
+    min-height: 100vh;
+    /* REQUIRED */
+    overflow-x: hidden;
+  }
+
+  .mobile_logo {
+    display: none;
+  }
+
+  /* DESKTOP BACKGROUND */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    opacity: 0.5;
+    background-image: url("https://raw.githubusercontent.com/Ashutosh100925/Music-Player/main/images/Music%20bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+  }
+
+  /* ===============================
+   NAVBAR
+================================ */
+  nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 60px;
+    z-index: 2;
+  }
+
+  nav a img {
+    width: 167px;
+  }
+
+  /* ===============================
+   LOGIN FORM
+================================ */
+  .form-wrapper {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 450px;
+    padding: 70px;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.75);
+    z-index: 1;
+  }
+
+  .form-wrapper h2 {
+    color: #fff;
+    font-size: 2rem;
+  }
+
+  .form-wrapper form {
+    margin: 25px 0 65px;
+  }
+
+  /* INPUTS */
+  .form-control {
+    height: 50px;
+    position: relative;
+    margin-bottom: 16px;
+  }
+
+  .form-control input {
+    width: 100%;
+    height: 100%;
+    background: #333;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 1rem;
+    padding: 0 20px;
+  }
+
+  .form-control input:is(:focus, :valid) {
+    background: #444;
+    padding: 16px 20px 0;
+  }
+
+  .form-control label {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1rem;
+    color: #8c8c8c;
+    pointer-events: none;
+    transition: 0.15s ease;
+  }
+
+  .form-control input:is(:focus, :valid)~label {
+    font-size: 0.75rem;
+    transform: translateY(-130%);
+  }
+
+  /* BUTTON */
+  form button {
+    width: 100%;
+    padding: 16px 0;
+    font-size: 1rem;
+    background: #0909e5;
+    color: #fff;
+    font-weight: 500;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    margin: 25px 0 10px;
+    transition: background 0.2s ease;
+  }
+
+  form button:hover {
+    background: #0827c4;
+  }
+
+  /* HELP TEXT */
+  .form-wrapper :where(label, p, small, a) {
+    color: #b3b3b3;
+  }
+
+  .form-wrapper a {
+    text-decoration: none;
+  }
+
+  .form-wrapper a:hover {
+    text-decoration: underline;
+  }
+
+  .form-help {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+  }
+
+  .remember-me {
+    display: flex;
+    align-items: center;
+  }
+
+  .remember-me input {
+    margin-right: 6px;
+    accent-color: #b3b3b3;
+  }
+
+  .form-wrapper p a {
+    color: #fff;
+  }
+
+  .form-wrapper small {
+    display: block;
+    margin-top: 15px;
+  }
+
+  .form-wrapper small a {
+    color: #0071eb;
+  }
+
+  .mobile-logo {
+    width: auto;
+    height: 150px;
+    /* 👈 visually BIG */
+    max-height: 150px;
+
+    object-fit: contain;
+
+    transform: scale(4.5);
+    /* 👀 looks larger */
+    transform-origin: center;
+    margin-top: 110px;
+    margin-left: -955px;
+
+
+  }
+
+  .mobile-logo-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* 👇 SMALL CONTAINER */
+    height: 110px;
+    max-height: 110px;
+
+    margin-top: 30px;
+    margin-bottom: 18px;
+    padding: 0;
+
+    overflow: hidden;
+    /* 🔥 prevents pushing form */
+    background: transparent;
+  }
+
+
+
+
+  @media (max-width: 740px) {
+
+
+    .mobile-logo {
+      width: auto;
+      height: 150px;
+      /* 👈 visually BIG */
+      max-height: 150px;
+
+      object-fit: contain;
+
+      transform: scale(5);
+      /* 👀 looks larger */
+      transform-origin: center;
+      margin-top: 120px;
+      margin-left: 85px;
+
+
+    }
+
+    .mobile-logo-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      /* 👇 SMALL CONTAINER */
+      height: 110px;
+      max-height: 110px;
+
+      margin-top: 30px;
+      margin-bottom: 18px;
+      padding: 0;
+
+      overflow: hidden;
+      /* 🔥 prevents pushing form */
+      background: transparent;
+    }
+
+
+
+    /* Hide desktop nav logo */
+    nav {
+      display: none;
+    }
+
+    /* Form becomes normal flow (not absolute center) */
+    .form-wrapper {
+      position: relative;
+      top: auto;
+      left: auto;
+      transform: none;
+
+      width: 92%;
+      max-width: 360px;
+      padding: 30px 22px;
+      margin: 0 auto 40px;
+
+      border-radius: 16px;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(14px);
+    }
+
+    /* Smaller heading */
+    .form-wrapper h2 {
+      font-size: 1.6rem;
+      text-align: center;
+    }
+
+    /* Inputs tighter */
+    .form-control {
+      height: 46px;
+    }
+
+    .form-control input {
+      font-size: 0.95rem;
+    }
+
+    /* Button slimmer */
+    form button {
+      padding: 14px 0;
+      font-size: 0.95rem;
+      border-radius: 10px;
+    }
+
+    /* Reduce spacing */
+    .form-wrapper form {
+      margin: 20px 0 30px;
+    }
+  }
+</style>
